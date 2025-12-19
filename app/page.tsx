@@ -42,7 +42,8 @@ export default function Home() {
         <Brands />
 
         {/* best_products_area */}
-        {/* <BestProducts /> */}
+        <BestProducts />
+
         {/* all_products_area */}
         <Products />
       </main>

@@ -2,18 +2,18 @@
   {
     "id": 1,
     "img": "/products/product1.png",
-    "name": "Wireless Headphones",
-    "price": 79.99,
+    "name": "ASUS FHD Gaming Laptop",
+    "price": 960,
     "prev_price": 99.99,
     "rating": 4.5,
-    "off": 20,
-    "status": "new"
+    "off": 35,
+    "status": null
   },
   {
     "id": 2,
     "img": "/products/product2.png",
-    "name": "Smartphone X200",
-    "price": 599.99,
+    "name": "IPS LCD Gaming Monitor",
+    "price": 1160,
     "prev_price": 599.99,
     "rating": 4.7,
     "off": null,
@@ -22,97 +22,97 @@
   {
     "id": 3,
     "img": "/products/product3.png",
-    "name": "Laptop Pro 15\"",
-    "price": 1099.99,
+    "name": "HAVIT HV-G92 Gamepad",
+    "price": 560,
     "prev_price": 1299.99,
     "rating": 4.8,
-    "off": 15,
+    "off": null,
     "status": "new"
   },
   {
     "id": 4,
     "img": "/products/product4.png",
-    "name": "Smartwatch S3",
-    "price": 249.99,
+    "name": "AK-900 Wired Keyboard",
+    "price": 200,
     "prev_price": 249.99,
     "rating": 4.3,
-    "off": null,
+    "off": 27,
     "status": null
   },
   {
     "id": 5,
     "img": "/products/product2.png",
-    "name": "Gaming Keyboard RGB",
+    "name": "2K Gaming Monitor",
     "price": 89.99,
     "prev_price": 119.99,
     "rating": 4.6,
     "off": 25,
-    "status": "new"
+    "status": null
   },
   {
     "id": 6,
     "img": "/products/product3.png",
-    "name": "Bluetooth Speaker Mini",
+    "name": "Gamepad HV-G92",
     "price": 49.99,
     "prev_price": 49.99,
     "rating": 4.2,
     "off": null,
-    "status": null
+    "status": "new"
   },
   {
     "id": 7,
     "img": "/products/product4.png",
-    "name": "4K LED Monitor",
-    "price": 299.99,
+    "name": "Ag-670 Keyboard",
+    "price": 200,
     "prev_price": 349.99,
     "rating": 4.4,
     "off": 15,
-    "status": "new"
+    "status": null
   },
   {
     "id": 8,
     "img": "/products/product1.png",
-    "name": "External SSD 1TB",
+    "name": "Gaming Laptop",
     "price": 129.99,
     "prev_price": 129.99,
     "rating": 4.7,
     "off": null,
-    "status": null
+    "status": "new"
   },
   {
     "id": 9,
     "img": "/products/product3.png",
-    "name": "Wireless Mouse",
-    "price": 39.99,
+    "name": "HAVIT HV-G92 Gamepad",
+    "price": 560,
     "prev_price": 49.99,
     "rating": 4.3,
-    "off": 20,
-    "status": "new"
+    "off": null,
+    "status": null
   },
   {
     "id": 10,
     "img": "/products/product4.png",
-    "name": "Noise Cancelling Earbuds",
-    "price": 69.99,
+    "name": "AK-900 Wired Keyboard",
+    "price": 200,
     "prev_price": 89.99,
     "rating": 4.5,
-    "off": 22,
+    "off": null,
     "status": null
   },
   {
     "id": 11,
     "img": "/products/product2.png",
-    "name": "Portable Charger 20k",
-    "price": 29.99,
+    "name": "LCD Gaming Monitor",
+    "price": 1160,
     "prev_price": 39.99,
     "rating": 4.6,
     "off": 25,
-    "status": "new"
+    "status": null
   },
   {
     "id": 12,
     "img": "/products/product1.png",
-    "name": "Smart Home Camera",
+    "name": "FHD Gaming Laptop",
     "price": 149.99,
     "prev_price": 179.99,
     "rating": 4.7,

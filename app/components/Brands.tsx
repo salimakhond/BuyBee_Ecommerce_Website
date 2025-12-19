@@ -70,7 +70,7 @@ export default function Brands() {
         {categories.map((item) => (
           <SwiperSlide key={item.title}>
             <div
-              className={`relative h-64 w-full rounded-[4px] border border-black/5 flex flex-col items-center justify-center gap-4 cursor-pointer`}
+              className={`relative h-64 w-full rounded border border-black/5 flex flex-col items-center justify-center gap-4 cursor-pointer`}
             >
               <Image
                 src={item.img}

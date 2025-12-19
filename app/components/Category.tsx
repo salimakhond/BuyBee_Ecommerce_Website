@@ -94,7 +94,7 @@ export default function Category() {
         {categories.map((item) => (
           <SwiperSlide key={item.name}>
             <div
-              className={`h-36 rounded-[4px] border border-black/5 flex flex-col items-center justify-center gap-4 cursor-pointer ${item.bg}`}
+              className={`h-36 rounded border border-black/5 flex flex-col items-center justify-center gap-4 cursor-pointer ${item.bg}`}
             >
               <Image src={item.icon} alt={item.name} width={56} height={56} />
               <p className="text-sm font-medium">{item.name}</p>
