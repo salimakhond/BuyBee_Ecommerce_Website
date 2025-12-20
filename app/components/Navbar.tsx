@@ -100,6 +100,7 @@ export default function Navbar() {
             </button>
           </div>
 
+          {/* mobile nav */}
           <div
             className={`md:hidden absolute -top-10 left-0 w-full bg-white shadow-md transition-transform duration-300 ${
               mobileMenuOpen ? "translate-y-0 top-20" : "-translate-y-full"
@@ -110,7 +111,7 @@ export default function Navbar() {
                 Home
               </Link>
               <Link href="/product" className="text-primary font-medium">
-                Products
+                Product Details
               </Link>
               <Link href="/offers" className="text-[#CD37AC] font-medium">
                 Hot Offers
