@@ -2,7 +2,7 @@
 import { useState } from "react";
 import AsideMenu from "./components/AsideMenu";
 import CategoryMenuBar from "./components/CategoryMenuBar";
-import Hero from "./Hero";
+import Hero from "./components/Hero";
 import Category from "./components/Category";
 import Brands from "./components/Brands";
 import BestProducts from "./components/BestProducts";
@@ -14,10 +14,14 @@ export default function Home() {
 
   return (
     <div className="min-h-screen">
-      <main className="max-w-360">
-        {/* category_menu */}
-        <CategoryMenuBar open={open} setOpen={setOpen} />
+      <div className="border-b border-t border-primary-black/30">
+        <div className="max-w-360 mx-auto">
+          {/* category_menu */}
+          <CategoryMenuBar open={open} setOpen={setOpen} />
+        </div>
+      </div>
 
+      <main className="max-w-360 mx-auto">
         <section className="container mx-auto grid grid-cols-12">
           {/* aside */}
           {open && (

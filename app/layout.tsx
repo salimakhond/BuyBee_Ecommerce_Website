@@ -31,12 +31,9 @@ export default function RootLayout({
       <body
         className={`${poppins.variable} ${inter.variable} antialiased font-inter `}
       >
-        <div className="max-w-360 mx-auto">
-          {/* nabBar */}
-          <Navbar />
-
-          {children}
-        </div>
+        {/* nabBar */}
+        <Navbar />
+        <div className="">{children}</div>
         {/* footer */}
         <Footer />
       </body>

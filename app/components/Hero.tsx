@@ -4,7 +4,7 @@ import { Swiper, SwiperSlide } from "swiper/react";
 import { Autoplay, Pagination } from "swiper/modules";
 import "swiper/css";
 import "swiper/css/pagination";
-import slide1 from "../public/banner1.png";
+import slide1 from "../../public/banner1.png";
 import Image from "next/image";
 
 export default function Hero() {

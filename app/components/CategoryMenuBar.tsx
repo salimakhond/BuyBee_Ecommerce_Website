@@ -18,7 +18,7 @@ export default function CategoryMenuBar({ open, setOpen }: any) {
         </button>
 
         {/* nav */}
-        <nav className="col-span-9 lg:col-span-10 flex gap-8 py-2.5 justify-center text-sm border-t border-b border-primary-black/30">
+        <nav className="col-span-9 lg:col-span-10 flex gap-8 py-2.5 justify-center text-sm ">
           <Link className="text-primary font-medium text-base" href="/">
             Home
           </Link>

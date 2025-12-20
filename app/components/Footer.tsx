@@ -1,6 +1,4 @@
 "use client";
-import Image from "next/image";
-import React from "react";
 
 export default function Footer() {
   return (
@@ -59,7 +57,7 @@ export default function Footer() {
                 <li className="list-disc ml-4">
                   <a
                     href="/faq"
-                    className="relative text-sm font-normal text-white hover:text-white after:block after:h-px after:w-0 after:bg-white after:transition-all after:duration-300 hover:after:w-1/12"
+                    className="relative text-sm font-normal text-white hover:text-white after:block after:h-px after:w-0 after:bg-white after:transition-all after:duration-300 hover:after:w-1j/12"
                   >
                     FAQ
                   </a>
