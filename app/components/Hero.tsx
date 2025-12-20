@@ -55,12 +55,12 @@ export default function Hero() {
             priority
           />
 
-          <div className="w-full md:w-122.5 flex items-center pl-0 md:pl-30">
+          <div className="absolute inset-0 w-full md:w-122.5 flex items-center pl-0 md:pl-30">
             <div className="">
               <h2 className="text-second-pink text-[48px] font-semibold leading-15 text-center">
                 Up to 15% off Voucher
               </h2>
-              <div className="">
+              <div className="text-center">
                 <p className="text-white text-[32px] font-semibold leading-15 mt-5">
                   On all types of products
                 </p>
@@ -84,12 +84,12 @@ export default function Hero() {
             priority
           />
 
-          <div className="w-full md:w-122.5 flex items-center pl-0 md:pl-30">
+          <div className="absolute inset-0 w-full md:w-122.5 flex items-center pl-0 md:pl-30">
             <div className="">
               <h2 className="text-second-pink text-[48px] font-semibold leading-15 text-center">
                 Up to 15% off Voucher
               </h2>
-              <div className="">
+              <div className="text-center">
                 <p className="text-white text-[32px] font-semibold leading-15 mt-5">
                   On all types of products
                 </p>
@@ -113,12 +113,12 @@ export default function Hero() {
             priority
           />
 
-          <div className="w-full md:w-122.5 flex items-center pl-0 md:pl-30">
+          <div className="absolute inset-0 w-full md:w-122.5 flex items-center pl-0 md:pl-30">
             <div className="">
               <h2 className="text-second-pink text-[48px] font-semibold leading-15 text-center">
                 Up to 15% off Voucher
               </h2>
-              <div className="">
+              <div className="text-center">
                 <p className="text-white text-[32px] font-semibold leading-15 mt-5">
                   On all types of products
                 </p>
@@ -142,12 +142,12 @@ export default function Hero() {
             priority
           />
 
-          <div className="w-full md:w-122.5 flex items-center pl-0 md:pl-30">
+          <div className="absolute inset-0 w-full md:w-122.5 flex items-center pl-0 md:pl-30">
             <div className="">
               <h2 className="text-second-pink text-[48px] font-semibold leading-15 text-center">
                 Up to 15% off Voucher
               </h2>
-              <div className="">
+              <div className="text-center">
                 <p className="text-white text-[32px] font-semibold leading-15 mt-5">
                   On all types of products
                 </p>
