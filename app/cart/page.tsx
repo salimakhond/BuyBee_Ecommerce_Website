@@ -80,12 +80,14 @@ export default function CartPage() {
               <table className="w-full text-sm">
                 <thead className="">
                   <tr className="text-left">
-                    <th className="p-4 font-semibold text-2xl">
+                    <th className="p-4 font-semibold text-sm lg:text-2xl">
                       Product Details
                     </th>
-                    <th className="font-semibold text-2xl">Quantity</th>
-                    <th className="font-semibold text-2xl">Price</th>
-                    <th className="font-semibold text-2xl">Total</th>
+                    <th className="font-semibold text-sm lg:text-2xl">
+                      Quantity
+                    </th>
+                    <th className="font-semibold text-sm lg:text-2xl">Price</th>
+                    <th className="font-semibold text-sm lg:text-2xl">Total</th>
                   </tr>
                 </thead>
 

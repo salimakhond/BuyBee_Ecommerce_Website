@@ -33,23 +33,25 @@ export default function CheckoutPage() {
               <h2 className="font-medium text-4xl mb-14">Shipping info form</h2>
 
               <form className="grid grid-cols-1 md:grid-cols-2 gap-6 text-sm">
-                <div className="flex flex-col gap-2">
-                  <label
-                    className="text-base font-normal text-black/40"
-                    htmlFor="firstName"
-                  >
-                    First Name*
-                  </label>
-                  <input className="border p-3 rounded" />
-                </div>
-                <div className="flex flex-col gap-2">
-                  <label
-                    className="text-base font-normal text-black/40"
-                    htmlFor="lastName"
-                  >
-                    Last Name*
-                  </label>
-                  <input className="border p-3 rounded" />
+                <div className="flex flex-row col-span-2 gap-2">
+                  <div className="flex flex-col w-6/12 gap-2">
+                    <label
+                      className="text-base font-normal text-black/40"
+                      htmlFor="firstName"
+                    >
+                      First Name*
+                    </label>
+                    <input className="border p-3 rounded" />
+                  </div>
+                  <div className="flex flex-col w-6/12 gap-2">
+                    <label
+                      className="text-base font-normal text-black/40"
+                      htmlFor="lastName"
+                    >
+                      Last Name*
+                    </label>
+                    <input className="border p-3 rounded" />
+                  </div>
                 </div>
                 <div className="flex flex-col col-span-2 gap-2">
                   <label
@@ -78,24 +80,27 @@ export default function CheckoutPage() {
                   </label>
                   <input className="border p-3 rounded" />
                 </div>
-                <div className="flex flex-col gap-2">
-                  <label
-                    className="text-base font-normal text-black/40"
-                    htmlFor="lastName"
-                  >
-                    Phone Number*
-                  </label>
-                  <input className="border p-3 rounded" />
+                <div className="flex flex-row col-span-2 gap-2">
+                  <div className="flex flex-col w-6/12 gap-2">
+                    <label
+                      className="text-base font-normal text-black/40"
+                      htmlFor="lastName"
+                    >
+                      Phone Number*
+                    </label>
+                    <input className="border p-3 rounded" />
+                  </div>
+                  <div className="flex flex-col w-6/12 gap-2">
+                    <label
+                      className="text-base font-normal text-black/40"
+                      htmlFor="lastName"
+                    >
+                      Email Address*
+                    </label>
+                    <input className="border p-3 rounded" />
+                  </div>
                 </div>
-                <div className="flex flex-col gap-2">
-                  <label
-                    className="text-base font-normal text-black/40"
-                    htmlFor="lastName"
-                  >
-                    Email Address*
-                  </label>
-                  <input className="border p-3 rounded" />
-                </div>
+
                 <div className="flex flex-col col-span-2 gap-2">
                   <label
                     className="text-base font-normal text-black/40"
