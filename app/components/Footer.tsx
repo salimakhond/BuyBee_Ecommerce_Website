@@ -1,8 +1,11 @@
 "use client";
+import Image from "next/image";
+import footer1 from "../../public/footer1.png";
+import footer2 from "../../public/footer2.png";
 
 export default function Footer() {
   return (
-    <footer className="bg-primary text-white pt-14 md:pt-25 px-4 md:px-0">
+    <footer className="bg-primary text-white pt-14 md:pt-25 px-4 md:px-8 lg:px-0">
       <div className="max-w-360 mx-auto">
         <div className="flex flex-col md:flex-row md:justify-between gap-5 lg:gap-20">
           {/* logo-description */}
@@ -15,6 +18,26 @@ export default function Footer() {
               and lifestyle products. We connect quality sellers with smart
               buyers — fast, secure, and reliable shopping.
             </p>
+            <div className="mt-8">
+              <h3 className="font-bold text-2xl mb-5">Check Our App on</h3>
+              <div className="flex items-center gap-4">
+                <Image
+                  src={footer1}
+                  alt="Google Play"
+                  width={110}
+                  height={40}
+                  priority
+                />
+
+                <Image
+                  src={footer2}
+                  alt="App Store"
+                  width={110}
+                  height={40}
+                  priority
+                />
+              </div>
+            </div>
           </div>
 
           <div className="md:w-2/3 grid grid-cols-1 sm:grid-cols-3 gap-5 lg:gap-12">
@@ -138,7 +161,7 @@ export default function Footer() {
         </div>
 
         {/* Optional: Bottom copyright */}
-        <div className="mt-14 md:mt-25 border-t border-white/40 pt-14 pb-5 text-center text-white font-normal text-base font-poppins">
+        <div className="mt-14  border-t border-white/40 pt-14 pb-5 text-center text-white font-normal text-base font-poppins">
           &copy; {new Date().getFullYear()} BuyBee. All rights reserved.
         </div>
       </div>

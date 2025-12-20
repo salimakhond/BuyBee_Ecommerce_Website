@@ -15,6 +15,7 @@ export default function SignUpPage() {
           <CategoryMenuBar open={open} setOpen={setOpen} />
         </div>
       </div>
+
       <main className="min-h-screen flex items-center justify-center">
         <section className="w-full max-w-212.5 px-4 md:px-8 lg:px-0 mt-14 mb-14 md:mb-30">
           <div className="bg-primary/5 p-10 rounded-[15px] px-10 md:px-20 py-10">
