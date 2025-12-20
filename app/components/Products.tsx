@@ -31,7 +31,6 @@ export default function Products() {
         <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-x-8 gap-y-12 md:gap-x-8 md:gap-y-15">
           {products.slice(0, visibleCount).map((product) => (
             <div key={product.id} className=" relative">
-              {/* Image wrapper */}
               <div className="relative ">
                 <div className="flex items-center justify-center rounded-t bg-[#F5F5F5] px-10 py-5">
                   <Image
@@ -43,14 +42,12 @@ export default function Products() {
                   />
                 </div>
 
-                {/* OFF badge */}
                 {product.off && (
                   <span className="absolute top-3 left-3 px-3 py-2 bg-[#DB4444] text-white text-xs font-normal rounded">
                     -{product.off}%
                   </span>
                 )}
 
-                {/* NEW badge */}
                 {product.status === "new" && (
                   <span className="absolute top-3 left-3 px-3 py-2 bg-[#00FF66] text-white text-xs font-normal rounded">
                     NEW
