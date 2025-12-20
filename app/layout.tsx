@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Poppins, Inter } from "next/font/google";
 import "./globals.css";
 import Navbar from "./components/Navbar";
+import Footer from "./components/Footer";
 
 const poppins = Poppins({
   variable: "--font-poppins",
@@ -28,10 +29,16 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${poppins.variable} ${inter.variable} antialiased font-inter max-w-360 mx-auto`}
+        className={`${poppins.variable} ${inter.variable} antialiased font-inter `}
       >
-        <Navbar />
-        {children}
+        <div className="max-w-360 mx-auto">
+          {/* nabBar */}
+          <Navbar />
+
+          {children}
+        </div>
+        {/* footer */}
+        <Footer />
       </body>
     </html>
   );

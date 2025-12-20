@@ -7,6 +7,7 @@ import Category from "./components/Category";
 import Brands from "./components/Brands";
 import BestProducts from "./components/BestProducts";
 import Products from "./components/Products";
+import NewArrival from "./components/NewArrival";
 
 export default function Home() {
   const [open, setOpen] = useState(true);
@@ -43,6 +44,9 @@ export default function Home() {
 
         {/* best_products_area */}
         <BestProducts />
+
+        {/* new_arrival_products_area  */}
+        <NewArrival />
 
         {/* all_products_area */}
         <Products />

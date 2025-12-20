@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import React from "react";
+import { IoCartOutline } from "react-icons/io5";
 
 const BestProducts = () => {
   const bestSellingProducts = [
@@ -64,7 +64,8 @@ const BestProducts = () => {
                   />
                 </div>
 
-                <button className="bg-primary text-white py-3 w-full rounded-b font-normal text-sm">
+                <button className="bg-primary text-white py-3 w-full rounded-b font-normal text-sm flex justify-center items-center gap-2">
+                  <IoCartOutline size={20} />
                   <Link href={"/"}>Add To Cart</Link>
                 </button>
               </div>

@@ -6,6 +6,7 @@ import SortByButton from "./buttons/SortByButton";
 import { Rating } from "@smastrom/react-rating";
 import "@smastrom/react-rating/style.css";
 import Link from "next/link";
+import { IoCartOutline } from "react-icons/io5";
 
 export default function Products() {
   const [visibleCount, setVisibleCount] = useState(8);
@@ -55,7 +56,8 @@ export default function Products() {
                     NEW
                   </span>
                 )}
-                <button className="bg-primary text-white py-3 w-full rounded-b font-normal text-sm">
+                <button className="bg-primary text-white py-3 w-full rounded-b font-normal text-sm flex justify-center items-center gap-2">
+                  <IoCartOutline size={20} />
                   <Link href={"/"}>Add To Cart</Link>
                 </button>
               </div>
