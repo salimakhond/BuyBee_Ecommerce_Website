@@ -1,36 +1,121 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# BuyBee Ecommerce Frontend
 
-## Getting Started
+🔗 **BuyBee Ecommerce Live Site:** ([YOUR_LIVE_LINK_HERE](https://buy-bee-ecommerce-website.vercel.app/))
 
-First, run the development server:
+---
+
+## Project Overview
+
+BuyBee is a **pixel-perfect, fully responsive frontend** of an Ecommerce website based on the provided Figma design.
+
+## 🛠 Tech Stack
+
+- **Framework:** Next.js (App Router)
+- **Language:** TypeScript
+- **Styling:** Tailwind CSS
+- **UI Components:** shadcn/ui
+- **Sliders:** Swiper.js
+- **Icons:** react-icons
+- **Ratings:** @smastrom/react-rating
+
+---
+
+## 📂 Project Structure
+
+```
+app/
+ ├─ layout.tsx                # Root layout
+ ├─ page.tsx                  # Home page
+ ├─ components/               # Reusable components
+ │    ├─ Navbar.tsx
+ │    ├─ CategoryMenuBar.tsx
+ │    ├─ AsideMenu.tsx
+ │    ├─ Hero.tsx
+ │    ├─ Footer.tsx
+ │    ├─ BestProducts.tsx
+ │    ├─ Brand.tsx
+ │    ├─ Category.tsx
+ │    ├─ NewArrival.tsx
+ │    └─ Products.tsx
+ ├─ public/                    # Dummy JSON data
+ │    └─ data/products.json
+ ├─ signin/page.tsx
+ ├─ signup/page.tsx
+ ├─ contact/page.tsx
+ ├─ product/page.tsx           # Product Details
+ ├─ cart/page.tsx
+ └─ checkOut/page.tsx
+```
+
+---
+
+## Data Handling
+
+- Dummy JSON data in `public/data/products.json`
+
+```json
+{
+  "id": 1,
+  "name": "Redmi Note 12",
+  "price": 250,
+  "prev_price": 300,
+  "rating": 4.5,
+  "img": "/images/redmi12.png",
+  "off": 20,
+  "status": "new"
+}
+```
+
+---
+
+## Styling & Responsiveness
+
+- Mobile-first design
+- Tailwind CSS for all styling
+- shadcn/ui for buttons, modals, inputs
+- React-rating for fractional stars
+- Swiper.js for responsive sliders
+
+---
+
+## Run Locally
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/salimakhond/BuyBee_Ecommerce_Website.git
+```
+
+2. Navigate into the project folder:
+
+```bash
+cd BuyBee_Ecommerce_Website
+```
+
+3. Install dependencies:
+
+```bash
+npm install
+```
+
+4. Run development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+5. Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Deployment
 
-## Learn More
+- Push code to public GitHub repository
+- Deploy on **Vercel**
+- Include live demo link in README
 
-To learn more about Next.js, take a look at the following resources:
+---
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Author
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Salauddin Salim

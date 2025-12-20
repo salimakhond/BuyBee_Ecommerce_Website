@@ -109,7 +109,7 @@ export default function Navbar() {
               <Link href="/" className="text-primary font-medium">
                 Home
               </Link>
-              <Link href="/products" className="text-primary font-medium">
+              <Link href="/product" className="text-primary font-medium">
                 Products
               </Link>
               <Link href="/offers" className="text-[#CD37AC] font-medium">
