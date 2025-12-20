@@ -84,8 +84,6 @@ export default function ProductDetailsPage() {
               </div>
             </div>
           </div>
-
-          {/* ---------------- */}
           <div className="space-y-6 mt-6">
             <div className="flex items-center gap-30 flex-wrap">
               <div className="flex items-center gap-3">
@@ -106,12 +104,9 @@ export default function ProductDetailsPage() {
                   </button>
                 </div>
               </div>
-
-              {/* Colours */}
               <div className="flex items-center gap-3">
                 <span className="text-xl font-medium text-black">Colours:</span>
 
-                {/* Purple (outline style) */}
                 <button
                   onClick={() => setColor("purple")}
                   className={`w-5 h-5 rounded-full flex items-center justify-center border 
@@ -119,16 +114,12 @@ export default function ProductDetailsPage() {
                 >
                   <span className="w-3 h-3 rounded-full bg-purple-600"></span>
                 </button>
-
-                {/* Black */}
                 <button
                   onClick={() => setColor("black")}
                   className={`w-5 h-5 rounded-full bg-black border 
             ${color === "black" ? "border-black" : "border-gray-300"}`}
                 />
               </div>
-
-              {/* Delivery */}
               <div className="flex items-start gap-3">
                 <FiTruck className="text-xl mt-1" />
                 <div>
@@ -141,8 +132,6 @@ export default function ProductDetailsPage() {
                 </div>
               </div>
             </div>
-
-            {/* Buttons */}
             <div className="flex items-center gap-4">
               <button className="bg-primary text-white px-10 py-3 rounded hover:bg-blue-700">
                 Buy Now
@@ -155,26 +144,20 @@ export default function ProductDetailsPage() {
               </button>
             </div>
           </div>
-
-          {/* ----------------- */}
         </section>
 
         {/* rating */}
-        <div className="mt-8">
-          {/* Header */}
+        <div className="mt-8 px-4 md:px-0">
           <div className="bg-[#C2FFFA] px-10 py-2 text-base font-normal">
             Ratings & Reviews of Apple MacBook
           </div>
 
           {/* Rating Summary */}
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 py-8">
-            {/* Left */}
             <div className="flex flex-col justify-center items-center gap-4">
               <h2 className="text-3xl font-semibold">4.5/5</h2>
               <Rating value={4.5} readOnly style={{ maxWidth: 200 }} />
             </div>
-
-            {/* Right Bars */}
             <div className="md:col-span-2 space-y-3">
               {[92, 29, 18, 8, 4].map((count, i) => (
                 <div key={i} className="flex items-center gap-4">
@@ -191,7 +174,6 @@ export default function ProductDetailsPage() {
             </div>
           </div>
 
-          {/* Reviews Header */}
           <div className="flex items-center justify-between border px-5 py-3">
             <h3 className="font-semibold">Product Reviews</h3>
             <button className="flex items-center gap-2 text-sm px-3 py-1 rounded">
@@ -202,9 +184,7 @@ export default function ProductDetailsPage() {
             </button>
           </div>
 
-          {/* Reviews */}
           <div className="space-y-6 py-6">
-            {/* Review 1 */}
             <div>
               <Rating value={5} readOnly style={{ maxWidth: 100 }} />
               <div className="flex justify-between items-center gap-2 mt-3 mb-3">
@@ -236,8 +216,7 @@ export default function ProductDetailsPage() {
           </div>
         </div>
 
-        {/* ----------- */}
-        <div className="mb-14 mt-10">
+        <div className="mb-14 mt-10 px-4 md:px-0">
           <div className="flex items-center justify-between mb-10 md:mb-20">
             <div>
               <h2 className="relative text-lg font-semibold text-primary border-b-4 md:border-b-10 border-primary pb-4">
