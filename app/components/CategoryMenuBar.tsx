@@ -25,7 +25,7 @@ export default function CategoryMenuBar({ open, setOpen }: any) {
           <Link className="text-primary font-medium text-base" href="/contact">
             Contact
           </Link>
-          <Link className="text-primary font-medium text-base" href="/products">
+          <Link className="text-primary font-medium text-base" href="/product">
             Products
           </Link>
           <Link
